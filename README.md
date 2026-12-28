@@ -2,7 +2,9 @@
 
 <h3 align="center">· Data Analyst ·</h3>
 
-<p align="center">I'm a Data Analyst skilled in Power BI, SQL, Excel and Python. I enjoy cleaning messy data, finding patterns and building dashboards that make decisions easier.</p>
+<p align="center">I'm a Data Analyst skilled in Power BI, SQL, Excel and Python. I enjoy cleaning messy data, finding patterns and building dashboards that make decisions easier.
+<p align="center">Senior Accountant with 4 years of experience in Tally, GST and TDS,  with a strong interest in Data Analytics . I combine financial understanding with Power BI, SQL, Excel and Python to turn raw data into clear insights.
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:b91c1c,50:f97316,100:fde047&height=3" width="100%" alt="divider"/>
 
@@ -71,6 +73,16 @@
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:b91c1c,50:f97316,100:fde047&height=3" width="100%" alt="divider"/>
+
+<p align="center">
+  <i>Accounting &amp; Finance</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Tally-1F4E79?style=for-the-badge" alt="Tally"/>
+  <img src="https://img.shields.io/badge/GST-0F766E?style=for-the-badge" alt="GST"/>
+  <img src="https://img.shields.io/badge/TDS-7C3AED?style=for-the-badge" alt="TDS"/>
+</p>
 
 ## 🚀 Featured Projects
 
