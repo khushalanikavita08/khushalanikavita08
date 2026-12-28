@@ -7,8 +7,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:b91c1c,50:f97316,100:fde047&height=3" width="100%" alt="divider"/>
 
 ## 💬 About me ..
-  <img align="right" width="320" height="200" alt="banner (1)" src="https://github.com/user-attachments/assets/bd81eecb-7937-49f2-9dd4-0817489d7008" />
-
+<img align="right" width="320" height="210" alt="banner (4)" src="https://github.com/user-attachments/assets/802ee22a-92c5-4df6-8517-95959865ae45" />
 
 - 🌍 I'm based in **Ahmedabad, India**                                                                  
 - 🎯 Focused on **data analysis** and **interactive dashboards**
