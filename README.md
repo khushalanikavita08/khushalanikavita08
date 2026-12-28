@@ -6,15 +6,15 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:b91c1c,50:f97316,100:fde047&height=3" width="100%" alt="divider"/>
 
-## 💬 About me ...
+## 💬 About me ..
+  <img align="right" width="320" height="200" alt="banner (1)" src="https://github.com/user-attachments/assets/bd81eecb-7937-49f2-9dd4-0817489d7008" />
 
-<img align="right" width="320" src="banner.svg" alt="dashboard illustration"/>
 
-- 🌍 I'm based in **Ahmedabad, India**
+- 🌍 I'm based in **Ahmedabad, India**                                                                  
 - 🎯 Focused on **data analysis** and **interactive dashboards**
 - 📊 Building **interactive dashboards** in Power BI and Excel
 - 🗄️ Writing **SQL** queries with joins, subqueries and window functions
-- 🐍 Using **Pandas** and **NumPy** to clean and analyse data
+- 🐍 Using **Pandas** and **NumPy** to clean and analyse data                                        
 - 💬 Ask me about `Power BI` `SQL` `Excel` `Python` `DAX`
 - 🌟 I turn raw data into clear, actionable insights
 
