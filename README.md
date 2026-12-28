@@ -19,7 +19,7 @@
 - 💬 Ask me about `Power BI` `SQL` `Excel` `Python` `DAX`
 - 🌟 I turn raw data into clear, actionable insights
 - 📒 Accounting background, with a good understanding of financial data
-- 💼 4 years of accounting experience.
+  
 
 
 <br clear="right"/>
