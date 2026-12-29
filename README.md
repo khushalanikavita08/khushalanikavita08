@@ -3,6 +3,9 @@
 <h3 align="center">· Aspiring Data Analyst ·</h3>
 
 <p align="center">I'm a Data Analyst skilled in Power BI, SQL, Excel and Python. I enjoy cleaning messy data, finding patterns and building dashboards that make decisions easier.
+
+  
+<h3 align="center">· B.com Graduate  ·</h3>
 <p align="center">Senior Accountant with 4 years of experience in Tally, GST and TDS,  with a strong interest in Data Analytics . I combine financial understanding with Power BI, SQL, Excel and Python to turn raw data into clear insights.
 </p>
 
